@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Modern ecommerce hero background",
+      "imageUrl": "https://picsum.photos/seed/shop1/1200/600",
+      "imageHint": "ecommerce shopping"
+    },
+    {
+      "id": "product-1",
+      "description": "Premium Wireless Headphones",
+      "imageUrl": "https://picsum.photos/seed/headphones/600/600",
+      "imageHint": "headphones gadget"
+    },
+    {
+      "id": "product-2",
+      "description": "Minimalist Watch",
+      "imageUrl": "https://picsum.photos/seed/watch/600/600",
+      "imageHint": "watch accessory"
+    },
+    {
+      "id": "product-3",
+      "description": "Leather Backpack",
+      "imageUrl": "https://picsum.photos/seed/backpack/600/600",
+      "imageHint": "backpack fashion"
+    },
+    {
+      "id": "product-4",
+      "description": "Smart Desk Lamp",
+      "imageUrl": "https://picsum.photos/seed/lamp/600/600",
+      "imageHint": "lamp technology"
+    },
+    {
+      "id": "product-5",
+      "description": "Ergonomic Chair",
+      "imageUrl": "https://picsum.photos/seed/chair/600/600",
+      "imageHint": "chair furniture"
+    },
+    {
+      "id": "product-6",
+      "description": "Mechanical Keyboard",
+      "imageUrl": "https://picsum.photos/seed/keyboard/600/600",
+      "imageHint": "keyboard computer"
+    }
+  ]
+}
